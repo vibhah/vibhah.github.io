@@ -48,6 +48,16 @@ p{margin:0 0 12px;max-width:68ch;color:var(--soft)}
 .summits span:hover{transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--route)}
 .summits b{font-size:26px!important;color:var(--route)!important;margin-bottom:3px}
 .summits span{font-size:12px!important;color:var(--soft)!important;font-weight:600}
+
+.hello h3{font-size:24px;margin-bottom:14px;color:var(--ink)}
+.hello{display:grid;grid-template-columns:minmax(0,max-content);align-content:start}
+.hello .mailbtn{display:flex;width:auto;max-width:100%;margin:0 0 14px;justify-content:flex-start;font-size:17px;padding:0 20px;white-space:nowrap}
+.hello h3,.hello .loc{grid-column:1}
+@media(max-width:420px){.hello .mailbtn{font-size:15.5px;padding:0 14px}}
+.hello .loc{width:0;min-width:100%}
+.hello .mailbtn+.mailbtn{background:var(--card);color:var(--ink)}
+.hello .loc{display:flex;gap:10px;align-items:flex-start;color:var(--ink);font-size:18px;margin-top:6px}
+.hello .loc svg{width:20px;height:20px;flex:none;margin-top:3px;fill:none;stroke:var(--route);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 </style></head><body>
 
 <style>
@@ -126,7 +136,7 @@ nav a:hover,nav a:focus-visible{color:var(--route)}
 <h1>Vibha Hande</h1>
 <div class="role">Product Manager who starts with the why, then builds</div>
 <p>Building software for industrial machines, semiconductor equipment and enterprise products since 2016. Now finishing a Master's in Technology &amp; Innovation Management, with a focus on AI.</p>
-<div class="summits" aria-label="Highlights"><span><b>80%</b>less manual build time</span><span><b>90%</b>smaller bug backlog</span><span><b>0</b>defects at launch</span></div>
+
 <div class="key"><span><i></i>my route so far</span><span><u></u>hover a waypoint</span></div>
 <ol class="tmini"><li><button type="button" data-i="0"><b>2012</b> Mysuru, B.E.</button><span class="tip">B.E. in Computer Science at NIE: AICTE merit scholar, fest core team, placement coordinator.</span></li><li><button type="button" data-i="1"><b>2016</b> Applied Materials</button><span class="tip">Software Engineer. Turned one-line feature requests into specs and user stories for wafer defect inspection systems.</span></li><li><button type="button" data-i="2"><b>2018</b> Schneider Electric</button><span class="tip">Built the Altivar Soft Starter ATS480 software from scratch. It replaced the legacy Altistart ATS48 with zero defects and won Dare to Disrupt.</span></li><li><button type="button" data-i="3"><b>2022</b> InsightSoftware</button><span class="tip">Specified a single-click release pipeline: builds went from 1.5 weeks to 2 days.</span></li><li><button type="button" data-i="4"><b>2025</b> Hochschule Harz, M.Eng.</button><span class="tip">Master's with CGPA 1.24, DAAD STIBET scholar, first-author AI research.</span></li><li><button type="button" data-i="5"><b>2027</b> Product Manager, next summit</button><span class="tip">Your team, maybe? <a href="#contact">Let's talk.</a></span></li></ol>
 </div>
@@ -465,6 +475,13 @@ div.stamp:focus{transform:rotate(0) translateY(-3px)}
 .contact h2{margin-bottom:12px}
 .line{font-size:19px;margin:8px 0}
 .line b{display:inline-block;min-width:120px;color:var(--brown)}
+.line{display:flex;gap:12px;align-items:baseline}.line b{flex:none}
+.cvnote{display:block;font-size:14px;color:var(--soft);margin-top:2px}
+@media(max-width:700px){.line{flex-direction:column;gap:2px}}
+.mailbtn{gap:10px;font-size:18px;text-transform:none}
+.mailbtn svg,.lnk svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.lnk{display:inline-flex;align-items:center;gap:7px}
+.mailbtn+.cvnote{display:block}
 .btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;background:var(--route);color:#fff;text-decoration:none;font-weight:600;border:1.5px solid var(--ink);box-shadow:4px 4px 0 var(--ink);margin-top:10px}
 .btn2{background:var(--card);color:var(--ink);margin-left:12px}
 .btn:focus-visible{outline:3px solid var(--brown);outline-offset:3px}
@@ -614,11 +631,12 @@ footer{padding:20px max(5vw,16px);color:var(--soft);font-size:14px;border-top:1p
 </div></section>
 
 <section id="contact" class="band" style="background:var(--sea)"><div class="wrap contact">
-<div><h2>Got a problem worth solving?</h2><p style="color:var(--ink);font-size:19px"><b>Tell me what you're building. I'll ask why, then I'll help you build it.</b></p><p class="opento-l">Currently open to</p><div class="opento"><span>Internship</span><span>Working student</span><span>Master's thesis</span></div><p style="color:var(--ink)">In product management or product ownership, anywhere in Germany. Ready from January 2027; thesis from March 2027.</p><a class="btn" href="mailto:vibha.hande@gmail.com">Pitch me your problem</a><a class="btn btn2" id="cvreq" href="mailto:vibha.hande@gmail.com?subject=CV%20request">Ask for my CV</a></div>
-<div>
-<div class="line"><b>Drop a line</b> <a href="mailto:vibha.hande@gmail.com">vibha.hande@gmail.com</a></div>
-<div class="line"><b>Say hello!</b> <a href="https://www.linkedin.com/in/vibhahande">On LinkedIn</a></div>
-<div class="line"><b>Find me</b> Saxony-Anhalt, Germany, and happy to move for the right team</div>
+<div><h2>Got a problem worth solving?</h2><p style="color:var(--ink);font-size:19px"><b>Tell me what you're building. I'll ask why, then I'll help you build it.</b></p><p class="opento-l">Currently open to</p><div class="opento"><span>Internship</span><span>Working student</span><span>Master's thesis</span></div><p style="color:var(--ink)">In product management or product ownership. Ready from January 2027; thesis from March 2027.</p></div>
+<div class="hello">
+<h3>Say hello!</h3>
+<a class="btn mailbtn" href="mailto:vibha.hande@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5 12 13l8.5-6.5"/></svg>vibha.hande@gmail.com</a>
+<a class="btn mailbtn" href="https://www.linkedin.com/in/vibhahande" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/></svg>LinkedIn</a>
+<p class="loc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6.1-6.5-11A6.5 6.5 0 0 1 18.5 10c0 4.9-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg><span>Saxony-Anhalt, Germany<small class="cvnote">Happy to move for the right team. My CV is one email away.</small></span></p>
 </div>
 </div></section>
 
